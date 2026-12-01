@@ -204,46 +204,62 @@
     }
     </script>
 
-    <!-- Schema.org : FAQ (optimise les rich snippets Google) -->
+    <!-- Schema.org : FAQ (identique à la section FAQ visible) -->
     <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "Comment prendre un taxi conventionné CPAM à Marseille ?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Appelez Central Taxi au 07 87 04 97 19. Munissez-vous de votre bon de transport médical délivré par votre médecin. Le transport est pris en charge directement par la CPAM, sans avance de frais de votre part."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Quels hôpitaux dessert Central Taxi à Marseille ?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Central Taxi dessert tous les hôpitaux de Marseille : Hôpital Nord, Timone, Conception, Hôpital Européen, Institut Paoli-Calmettes, Sainte-Marguerite, et tous les centres de soins du département 13."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Le taxi médicalisé est-il disponible le week-end ?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Oui, Central Taxi est disponible 7 jours sur 7, 24 heures sur 24 pour les transports médicaux conventionnés. La réservation est conseillée pour les transports programmés."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Faut-il avancer les frais pour un taxi conventionné ?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Non. Central Taxi pratique le tiers-payant. Avec votre bon de transport, la CPAM règle directement la course. Vous n'avez rien à payer."
-                }
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Comment prendre un taxi conventionné CPAM à Marseille ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Appelez Central Taxi au 07 87 04 97 19, 7j/7. Munissez-vous de votre bon de transport (prescription médicale de transport délivrée par votre médecin) et de votre carte Vitale. Le transport est pris en charge directement par la CPAM, sans avance de frais."
             }
-        ]
-    }
+        },
+        {
+            "@type": "Question",
+            "name": "Qu'est-ce qu'un taxi conventionné (VSL) et qui peut en bénéficier ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Un taxi conventionné est un véhicule agréé par l'Assurance Maladie pour le transport médical assis (VSL). Il s'adresse aux patients dont l'état justifie un transport prescrit : consultations, examens, chimiothérapie, radiothérapie, dialyse, hospitalisations, suivi en ALD. Voir notre page transport ALD 100%."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Faut-il avancer les frais pour un taxi conventionné ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Non. Central Taxi pratique le tiers payant : avec votre bon de transport et votre carte Vitale, la CPAM règle directement la course. Vous n'avancez rien (100 % en ALD, 65 % + mutuelle sinon). Détails sur la page sans avance de frais."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Quels hôpitaux de Marseille desservez-vous ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tous : Timone, Institut Paoli-Calmettes, Hôpital Nord, Conception, Européen, Saint-Joseph, Sainte-Marguerite et Clairval, ainsi que toutes les cliniques des Bouches-du-Rhône."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Venez-vous me chercher en dehors de Marseille ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Nous assurons le transport longue distance vers les hôpitaux de Marseille depuis toute la région PACA (Aix, Toulon, Avignon, Salon, Manosque, Gap…). Il n'y a aucune limite de distance ; au-delà de 150 km, nous gérons l'accord préalable. Voir transport longue distance vers Marseille."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Le taxi médicalisé est-il disponible le week-end ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui, Central Taxi est disponible 7j/7, 24h/24 pour les transports médicaux conventionnés. La réservation est conseillée pour les transports programmés ; nous traitons aussi les demandes urgentes et les sorties d'hospitalisation."
+            }
+        }
+    ]
+}
     </script>
 
     <!-- ===== PRECONNECT & FONTS ===== -->
@@ -825,6 +841,46 @@
             <!-- Elfsight Google Reviews -->
             <script src="https://elfsightcdn.com/platform.js" async></script>
             <div class="elfsight-app-99b3f47e-daa2-41b0-9bdd-d875bf76a7e1" data-elfsight-app-lazy></div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ (contenu + maillage) ===== -->
+    <section class="section-padding" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-circle-question"></i> Questions fréquentes</span>
+                <h2 class="section-title">Taxi conventionné CPAM à Marseille : vos questions</h2>
+                <p class="section-subtitle">Bon de transport, tiers payant, ALD, hôpitaux desservis, longue distance… tout ce qu'il faut savoir sur le transport médical conventionné à Marseille.</p>
+            </div>
+            <div class="card-box faq-box" style="max-width: 860px; margin: 0 auto;">
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-header">Comment prendre un taxi conventionné CPAM à Marseille ? <i class="fa-solid fa-chevron-down"></i></button>
+                        <div class="accordion-content"><p>Appelez Central Taxi au <a href="tel:0787049719" class="phone-link" data-phone="0787049719">07 87 04 97 19</a>, 7j/7. Munissez-vous de votre <strong>bon de transport</strong> (prescription médicale de transport délivrée par votre médecin) et de votre carte Vitale. Le transport est pris en charge directement par la CPAM, sans avance de frais.</p></div>
+                    </div>
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-header">Qu'est-ce qu'un taxi conventionné (VSL) et qui peut en bénéficier ? <i class="fa-solid fa-chevron-down"></i></button>
+                        <div class="accordion-content"><p>Un taxi conventionné est un véhicule agréé par l'Assurance Maladie pour le <strong>transport médical assis</strong> (VSL). Il s'adresse aux patients dont l'état justifie un transport prescrit : consultations, examens, chimiothérapie, radiothérapie, dialyse, hospitalisations, suivi en ALD. Voir notre page <a href="transport-ald-100-marseille.html">transport ALD 100%</a>.</p></div>
+                    </div>
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-header">Faut-il avancer les frais pour un taxi conventionné ? <i class="fa-solid fa-chevron-down"></i></button>
+                        <div class="accordion-content"><p>Non. Central Taxi pratique le <strong>tiers payant</strong> : avec votre bon de transport et votre carte Vitale, la CPAM règle directement la course. Vous n'avancez rien (100 % en ALD, 65 % + mutuelle sinon). Détails sur la page <a href="taxi-sans-avance-de-frais-marseille.html">sans avance de frais</a>.</p></div>
+                    </div>
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-header">Quels hôpitaux de Marseille desservez-vous ? <i class="fa-solid fa-chevron-down"></i></button>
+                        <div class="accordion-content"><p>Tous : <a href="taxi-conventionne-hopital-timone.html">Timone</a>, <a href="taxi-conventionne-institut-paoli-calmettes.html">Institut Paoli-Calmettes</a>, <a href="taxi-conventionne-hopital-nord.html">Hôpital Nord</a>, <a href="taxi-conventionne-hopital-conception.html">Conception</a>, Européen, Saint-Joseph, Sainte-Marguerite et <a href="taxi-conventionne-hopital-clairval.html">Clairval</a>, ainsi que toutes les cliniques des Bouches-du-Rhône.</p></div>
+                    </div>
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-header">Venez-vous me chercher en dehors de Marseille ? <i class="fa-solid fa-chevron-down"></i></button>
+                        <div class="accordion-content"><p>Oui. Nous assurons le <strong>transport longue distance</strong> vers les hôpitaux de Marseille depuis toute la région PACA (Aix, Toulon, Avignon, Salon, Manosque, Gap…). Il n'y a aucune limite de distance ; au-delà de 150 km, nous gérons l'accord préalable. Voir <a href="taxi-conventionne-longue-distance-marseille.html">transport longue distance vers Marseille</a>.</p></div>
+                    </div>
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-header">Le taxi médicalisé est-il disponible le week-end ? <i class="fa-solid fa-chevron-down"></i></button>
+                        <div class="accordion-content"><p>Oui, Central Taxi est disponible <strong>7j/7, 24h/24</strong> pour les transports médicaux conventionnés. La réservation est conseillée pour les transports programmés ; nous traitons aussi les demandes urgentes et les sorties d'hospitalisation.</p></div>
+                    </div>
+                </div>
+                <p style="text-align:center; margin-top: 24px;"><a href="faq.html" class="btn btn--outline btn--sm">Voir toutes les questions <i class="fa-solid fa-arrow-right"></i></a></p>
+            </div>
         </div>
     </section>
 
