@@ -266,7 +266,7 @@
                     <li><a href="blog.html" class="header__nav-link">Blog</a></li>
                     <li><a href="faq.html" class="header__nav-link">FAQ</a></li>
                     <li><a href="avis.html" class="header__nav-link">Avis (4.9★)</a></li>
-                    <li><a href="reservation.html" class="header__nav-link header__nav-link--cta"><i class="fa-solid fa-calendar-plus"></i> Réserver</a></li>
+                    <li><a href="tel:0638518137" class="header__nav-link header__nav-link--cta phone-link" data-phone="0638518137"><i class="fa-solid fa-phone"></i> Appeler</a></li>
                 </ul>
             </nav>
 
@@ -292,7 +292,7 @@
             <li><a href="blog.html" class="mobile-nav__link">Blog Conseils</a></li>
             <li><a href="faq.html" class="mobile-nav__link">FAQ</a></li>
             <li><a href="avis.html" class="mobile-nav__link">Avis Patients (4.9★)</a></li>
-            <li><a href="reservation.html" class="mobile-nav__link mobile-nav__link--cta"><i class="fa-solid fa-calendar-plus"></i> Réserver un transport</a></li>
+            <li><a href="tel:0638518137" class="mobile-nav__link mobile-nav__link--cta phone-link" data-phone="0638518137"><i class="fa-solid fa-phone"></i> Appeler maintenant</a></li>
         </ul>
         <a href="tel:0638518137" class="mobile-nav__phone phone-link" data-phone="0638518137">
             <i class="fa-solid fa-phone"></i> 06 38 51 81 37
@@ -333,11 +333,6 @@
                         data-phone="0638518137">
                         <i class="fa-solid fa-phone-volume"></i>
                         Appeler maintenant
-                    </a>
-                    <a href="reservation.html" class="btn btn--secondary open-reservation-btn"
-                        id="hero-reservation-btn">
-                        <i class="fa-solid fa-calendar-plus"></i>
-                        Réserver un transport
                     </a>
                 </div>
                 <div class="hero__trust-badges">
@@ -853,145 +848,6 @@
             </div>
         </div>
     </footer>
-
-    <!-- ===== RESERVATION MODAL ===== -->
-    <div class="modal-overlay" id="reservation-modal">
-        <div class="modal">
-            <button class="modal__close" id="modal-close-btn" aria-label="Fermer">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-
-            <div class="modal__header">
-                <div class="modal__header-icon">
-                    <i class="fa-solid fa-calendar-check"></i>
-                </div>
-                <h2 class="modal__title">Réserver un Transport</h2>
-                <p class="modal__subtitle">Remplissez le formulaire ci-dessous. Nous vous confirmerons votre réservation
-                    par téléphone.</p>
-            </div>
-
-            <form class="modal__form" id="reservation-form">
-                <!-- Web3Forms -->
-                <input type="hidden" name="access_key" value="b3ce89ca-8b44-427b-83f3-20646cead8e2">
-                <input type="hidden" name="subject" value="🚕 Nouvelle Réservation - Central Taxi">
-                <input type="hidden" name="from_name" value="Central Taxi - Réservation en ligne">
-                <input type="checkbox" name="botcheck" class="hidden" style="display:none;" tabindex="-1" autocomplete="off">
-                <!-- Étape 1 : Informations personnelles -->
-                <div class="form-section">
-                    <h3 class="form-section__title"><i class="fa-solid fa-user"></i> Vos informations</h3>
-                    <div class="form-row form-row--2">
-                        <div class="form-group">
-                            <label for="res-nom">Nom complet *</label>
-                            <input type="text" id="res-nom" name="nom" placeholder="Votre nom et prénom" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="res-tel">Téléphone *</label>
-                            <input type="tel" id="res-tel" name="telephone" placeholder="06 XX XX XX XX" required>
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <label for="res-email">Email</label>
-                        <input type="email" id="res-email" name="email" placeholder="votre@email.fr">
-                    </div>
-                </div>
-
-                <!-- Étape 2 : Détails du transport -->
-                <div class="form-section">
-                    <h3 class="form-section__title"><i class="fa-solid fa-truck-medical"></i> Votre transport</h3>
-                    <div class="form-group">
-                        <label for="res-type">Type de transport *</label>
-                        <select id="res-type" name="type" required>
-                            <option value="" disabled selected>Choisissez un type de transport</option>
-                            <option value="taxi-medicalise">Taxi Médicalisé</option>
-                            <option value="vsl">Taxi VSL (Véhicule Sanitaire Léger)</option>
-                            <option value="chimio">Chimiothérapie / Radiothérapie</option>
-                            <option value="dialyse">Dialyse</option>
-                            <option value="consultation">Consultation / Examen</option>
-                            <option value="autre">Autre</option>
-                        </select>
-                    </div>
-                    <div class="form-row form-row--2">
-                        <div class="form-group">
-                            <label for="res-date">Date souhaitée *</label>
-                            <input type="date" id="res-date" name="date" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="res-heure">Heure de prise en charge *</label>
-                            <input type="time" id="res-heure" name="heure" required>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Étape 3 : Trajet -->
-                <div class="form-section">
-                    <h3 class="form-section__title"><i class="fa-solid fa-route"></i> Trajet</h3>
-                    <div class="form-group">
-                        <label for="res-depart">Adresse de départ *</label>
-                        <input type="text" id="res-depart" name="depart"
-                            placeholder="Ex : 10 rue de la République, 13001 Marseille" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="res-destination">Destination *</label>
-                        <select id="res-destination" name="destination" required>
-                            <option value="" disabled selected>Choisissez une destination</option>
-                            <option value="hopital-nord">Hôpital Nord</option>
-                            <option value="timone">Hôpital de la Timone</option>
-                            <option value="conception">Hôpital de la Conception</option>
-                            <option value="europeen">Hôpital Européen</option>
-                            <option value="paoli-calmettes">Institut Paoli-Calmettes</option>
-                            <option value="sainte-marguerite">Hôpital Sainte-Marguerite</option>
-                            <option value="autre">Autre (préciser ci-dessous)</option>
-                        </select>
-                    </div>
-                    <div class="form-group" id="autre-destination-group" style="display:none;">
-                        <label for="res-destination-autre">Précisez la destination</label>
-                        <input type="text" id="res-destination-autre" name="destination_autre"
-                            placeholder="Adresse ou nom de l'établissement">
-                    </div>
-                </div>
-
-                <!-- Étape 4 : Informations complémentaires -->
-                <div class="form-section">
-                    <h3 class="form-section__title"><i class="fa-solid fa-file-medical"></i> Informations
-                        complémentaires</h3>
-                    <div class="form-row form-row--2">
-                        <div class="form-group">
-                            <label for="res-bon">Bon de transport</label>
-                            <select id="res-bon" name="bon_transport">
-                                <option value="oui">Oui, j'ai un bon de transport</option>
-                                <option value="en-cours">En cours d'obtention</option>
-                                <option value="non">Non, pas encore</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="res-retour">Retour prévu ?</label>
-                            <select id="res-retour" name="retour">
-                                <option value="oui">Oui, aller-retour</option>
-                                <option value="non">Non, aller simple</option>
-                                <option value="regulier">Trajet régulier (plusieurs dates)</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <label for="res-notes">Remarques particulières</label>
-                        <textarea id="res-notes" name="notes" rows="3"
-                            placeholder="Fauteuil roulant, mobilité réduite, équipement spécial..."></textarea>
-                    </div>
-                </div>
-
-                <!-- Bouton submit -->
-                <div class="form-actions">
-                    <p class="form-legal"><i class="fa-solid fa-shield-heart"></i> Vos données sont utilisées uniquement
-                        pour votre réservation. Conventionné CPAM 13.</p>
-                    <button type="submit" class="btn btn--primary btn--lg btn--full" id="submit-reservation-btn">
-                        <i class="fa-solid fa-paper-plane"></i>
-                        Envoyer ma demande de réservation
-                    </button>
-                </div>
-            </form>
-
-        </div>
-    </div>
 
     <!-- ===== MOBILE STICKY CTA ===== -->
     <div class="mobile-cta" id="mobile-cta">

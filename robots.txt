@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /merci.html
 
 Sitemap: https://www.central-taxi.fr/sitemap.xml
